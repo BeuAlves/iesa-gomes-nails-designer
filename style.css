@@ -1,3 +1,14 @@
+a, button {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 2px solid #e4b0b8;
+    outline-offset: 3px;
+}
+
 /* Reset e Base */
 * {
     margin: 0;
@@ -357,7 +368,7 @@ h2 {
     background-color: #e4b0b8;
     color: #121011;
     border-color: #e4b0b8;
-    transform: translateY(-50%) scale(1.08);
+    transform: translateY(-50%);
 }
 
 /* Ajustes para ecrãs de Computador */
